@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\shipment_class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\shipment_class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\priorityinternationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\priorityinternationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\standard_shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\standard_shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\completedshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\completedshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\deliveryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\deliveryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\struct_delivery_address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\struct_delivery_address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|d:\\route\\assignments\\assignment oop 3\\consoleapp1\\consoleapp1\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B68813F-23C2-8DF2-1B1F-9033A2893F62}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "standard_shipment.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\standard_shipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\standard_shipment.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\standard_shipment.cs",
+              "RelativeToolTip": "ConsoleApp1\\standard_shipment.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T18:41:32.654Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAvwIMAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T18:03:51.864Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\DeliveryCenter.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\DeliveryCenter.cs",
+              "RelativeToolTip": "ConsoleApp1\\DeliveryCenter.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAUwI4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T19:59:43.492Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeliveryHelper.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\DeliveryHelper.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\DeliveryHelper.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\DeliveryHelper.cs",
+              "RelativeToolTip": "ConsoleApp1\\DeliveryHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:50:23.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CompletedShipment.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\CompletedShipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\CompletedShipment.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\CompletedShipment.cs",
+              "RelativeToolTip": "ConsoleApp1\\CompletedShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:42:45.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\Driver.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Driver.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\Driver.cs",
+              "RelativeToolTip": "ConsoleApp1\\Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:25:12.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PriorityInternationalShipment.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\PriorityInternationalShipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\PriorityInternationalShipment.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\PriorityInternationalShipment.cs",
+              "RelativeToolTip": "ConsoleApp1\\PriorityInternationalShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:14:34.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shipment_Class1.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\Shipment_Class1.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Shipment_Class1.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\Shipment_Class1.cs",
+              "RelativeToolTip": "ConsoleApp1\\Shipment_Class1.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAIwM4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T19:42:41.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InternationalShipment.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\InternationalShipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\InternationalShipment.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\InternationalShipment.cs",
+              "RelativeToolTip": "ConsoleApp1\\InternationalShipment.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAswEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T19:45:29.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExpressShipment.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\ExpressShipment.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\ExpressShipment.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\ExpressShipment.cs",
+              "RelativeToolTip": "ConsoleApp1\\ExpressShipment.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T19:21:44.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "struct_Delivery_Address.cs",
+              "DocumentMoniker": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\struct_Delivery_Address.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\struct_Delivery_Address.cs",
+              "ToolTip": "D:\\route\\assignments\\assignment oop 3\\ConsoleApp1\\ConsoleApp1\\struct_Delivery_Address.cs",
+              "RelativeToolTip": "ConsoleApp1\\struct_Delivery_Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T18:21:41.457Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
